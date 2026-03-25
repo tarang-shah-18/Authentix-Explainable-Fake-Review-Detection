@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Large datasets
+fake reviews.csv
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# Models (optional to exclude if you want to keep them local, but these are small)
+# *.pkl
